@@ -1,0 +1,25 @@
+name: multilogin_hub
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.0.0
+  webview_flutter: ^4.8.0
+  local_auth: ^2.1.8
+  uuid: ^4.3.3
+
+flutter:
+  uses-material-design: true
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  test: ^1.24.0
+  lints: ^4.0.0
