@@ -58,6 +58,7 @@ class _WebContainerScreenState extends ConsumerState<WebContainerScreen>
     final guard = BiometricGuard();
     final ok = await guard.authenticateIfAvailable(
       reason: 'Bitte bestätigen, um fortzufahren.',
+      context: context,
     );
     if (!mounted || !ok) {
       return;
