@@ -89,6 +89,7 @@ class _AccountsView extends ConsumerWidget {
                     final guard = BiometricGuard();
                     final ok = await guard.authenticateIfAvailable(
                       reason: 'Bitte bestätigen, um den Account zu öffnen.',
+                      context: context,
                     );
                     if (!context.mounted || !ok) {
                       return;
